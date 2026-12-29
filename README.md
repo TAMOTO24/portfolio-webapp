@@ -35,13 +35,7 @@ Email delivery requires a configured Resend account.
 
 ## Portfolio demo
 
-[![Watch the portfolio demo](public/images/portfolio-preview.jpg)](public/videos/portfolio-demo.mp4)
-
-[Watch the portfolio demo](public/videos/portfolio-demo.mp4)
-
-<!-- For an inline GitHub player, upload public/videos/portfolio-demo.mp4 to an issue or pull
-request comment, then replace the thumbnail and link above with the generated
-https://github.com/user-attachments/assets/... URL on a line by itself. -->
+https://github.com/user-attachments/assets/552c5962-3f37-47e5-8e27-5b9205f87dfc
 
 ## Project structure
 
