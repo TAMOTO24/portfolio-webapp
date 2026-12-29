@@ -35,9 +35,7 @@ Email delivery requires a configured Resend account.
 
 ## Portfolio demo
 
-[![Watch the portfolio demo](docs/Portfolio-preview.jpg)](docs/Portfolio.mp4)
-
-[Watch the portfolio demo](docs/Portfolio.mp4)
+https://github.com/user-attachments/assets/552c5962-3f37-47e5-8e27-5b9205f87dfc
 
 <!-- For an inline GitHub player, upload docs/Portfolio.mp4 to an issue or pull
 request comment, then replace the thumbnail and link above with the generated
