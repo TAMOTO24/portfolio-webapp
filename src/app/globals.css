@@ -162,13 +162,13 @@ a {
 
 .slide-in-left {
   opacity: 0;
-  animation: 1s slideFromLeft linear both;
+  animation: slideFromLeft 2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
 @keyframes slideFromLeft {
   from {
     opacity: 0;
-    transform: translateX(-100px);
+    transform: translateX(-50px);
   }
 
   to {

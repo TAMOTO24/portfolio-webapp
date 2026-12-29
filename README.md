@@ -1,36 +1,64 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Olexandr Levkovich — Portfolio
 
-## Getting Started
+A personal portfolio for an AI creator and full-stack developer. The site showcases skills, web projects, and AI videos, and includes a contact form for new opportunities.
 
-First, run the development server:
+## Features
+
+- Home page with a personal introduction and tech stack
+- Case Studies page with projects, repository links, and a video gallery
+- Video playback in the Case Studies gallery
+- Get in Touch page with a contact form and social links
+
+## Technologies
+
+Next.js 16, React 19, TypeScript, CSS, and Resend for email delivery.
+
+## Getting started
+
+You will need Node.js 20.9 or newer and npm.
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+To send messages through the contact form, create a `.env.local` file in the project root and enter your values.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```dotenv
+RESEND_API_KEY=your_resend_api_key
+EMAIL_USER=your_email@example.com
+```
 
-## Learn More
+Email delivery requires a configured Resend account.
 
-To learn more about Next.js, take a look at the following resources:
+## Project video
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+[Watch the existing project video](public/videos/5.mp4)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+<!-- Replace the link above with your own video link.
+For an inline GitHub player, upload your video to a GitHub issue or pull request
+comment and paste the generated attachment URL on its own line here.
+You can cancel the comment without posting it. -->
 
-## Deploy on Vercel
+To show an inline player on GitHub, attach your video to an issue or pull request comment, copy the generated attachment URL, and paste it on a line by itself in this section. You can also replace the link above with a link to any hosted video.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Project structure
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```text
+src/app/                    Pages, shared layout, and styles
+src/app/action/mailer.ts    Email delivery through Resend
+src/components/Header/      Navigation
+public/videos/             Video files
+public/images/             Project images
+public/icons/              Icons
+```
+
+## Checks and production build
+
+```bash
+npm run lint
+npm run build
+npm run start
+```
