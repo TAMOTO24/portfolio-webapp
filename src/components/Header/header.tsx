@@ -6,6 +6,7 @@ export default function Header() {
   const pages: { to: string; label: string }[] = [
     { to: "/", label: "Home" },
     { to: "/case-studies", label: "Case Studies" },
+    { to: "/video", label: "Portfolio Film" },
     { to: "/get-in-touch", label: "Get in Touch" },
   ];
 
@@ -18,19 +19,11 @@ export default function Header() {
         fontFamily: "var(--font-plex-mono)",
       }}
     >
-      <nav
-        style={{
-          display: "flex",
-          gap: "5rem",
-          padding: "1rem",
-          alignItems: "center",
-          justifyContent: "center",
-        }}
-      >
+      <nav className="portfolio-nav" aria-label="Main navigation">
         {pages.map((page) => (
           <Link
             key={page.label}
-            style={{ fontSize: "1.25rem" }}
+            aria-current={pathname === page.to ? "page" : undefined}
             className={pathname === page.to ? "selected" : undefined}
             href={page.to}
           >

@@ -17,6 +17,33 @@
   border-bottom: 2px solid #f0f0f0;
 }
 
+.portfolio-nav {
+  display: flex;
+  gap: clamp(1rem, 4vw, 4rem);
+  padding: 1rem;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  font-size: clamp(0.9rem, 1.5vw, 1.25rem);
+}
+
+.portfolio-nav img {
+  display: block;
+  width: 40px;
+  height: 40px;
+}
+
+@media (max-width: 640px) {
+  .portfolio-nav {
+    gap: 0.75rem 1rem;
+    padding: 0.8rem 0.5rem;
+  }
+  .portfolio-nav img {
+    width: 26px;
+    height: 26px;
+  }
+}
+
 html {
   height: 100%;
 }
