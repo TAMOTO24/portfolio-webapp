@@ -33,16 +33,15 @@ EMAIL_USER=your_email@example.com
 
 Email delivery requires a configured Resend account.
 
-## Project video
+## Portfolio demo
 
-[Watch the existing project video](public/videos/5.mp4)
+[![Watch the portfolio demo](docs/Portfolio-preview.jpg)](docs/Portfolio.mp4)
 
-<!-- Replace the link above with your own video link.
-For an inline GitHub player, upload your video to a GitHub issue or pull request
-comment and paste the generated attachment URL on its own line here.
-You can cancel the comment without posting it. -->
+[Watch the portfolio demo](docs/Portfolio.mp4)
 
-To show an inline player on GitHub, attach your video to an issue or pull request comment, copy the generated attachment URL, and paste it on a line by itself in this section. You can also replace the link above with a link to any hosted video.
+<!-- For an inline GitHub player, upload docs/Portfolio.mp4 to an issue or pull
+request comment, then replace the thumbnail and link above with the generated
+https://github.com/user-attachments/assets/... URL on a line by itself. -->
 
 ## Project structure
 
